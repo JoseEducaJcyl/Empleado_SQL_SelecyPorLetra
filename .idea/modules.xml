@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/Empleado_SQL_SelecyPorLetra.iml" filepath="$PROJECT_DIR$/Empleado_SQL_SelecyPorLetra.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Empleado_SQL_SelectPorLetra.iml" filepath="$PROJECT_DIR$/Empleado_SQL_SelectPorLetra.iml" />
     </modules>
   </component>
 </project>
